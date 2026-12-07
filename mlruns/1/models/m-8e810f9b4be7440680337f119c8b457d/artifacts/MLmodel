@@ -1,0 +1,23 @@
+artifact_path: file:///D:/Ecommerce_Delivery_MLOps/mlruns/1/models/m-8e810f9b4be7440680337f119c8b457d/artifacts
+flavors:
+  python_function:
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.sklearn
+    model_path: model.pkl
+    predict_fn: predict
+    python_version: 3.12.0
+  sklearn:
+    code: null
+    pickled_model: model.pkl
+    serialization_format: cloudpickle
+    sklearn_version: 1.6.1
+    skops_trusted_types: null
+mlflow_version: 3.18.0
+model_id: m-8e810f9b4be7440680337f119c8b457d
+model_size_bytes: 1875007
+model_uuid: m-8e810f9b4be7440680337f119c8b457d
+prompts: null
+run_id: 627b501f8bbb415ebba0173dbac2d9b6
+utc_time_created: '2026-12-07 04:00:42.956139'
